@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Book Finder</h1>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search books...">
+        <button onclick="searchBooks()">Search</button>
+        <button onclick="showFavorites()">❤️ Favorites</button>
+    </div>
+
+    <div id="booksContainer" class="books"></div>
+
+    <div class="pagination">
+        <button onclick="prevPage()">⬅ Prev</button>
+        <button onclick="nextPage()">Next ➡</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
